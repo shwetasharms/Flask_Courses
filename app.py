@@ -16,5 +16,15 @@ def contact():
     return("Contact Page")
 
 
+# Dynamic Routes
+@app.route("/user/<name>")
+def user(name):
+    return f"Hello {name}"
+
+# Multiple Dynamic parameters 
+@app.route("/student/<name>/<course>")
+def student(name, course):
+    return f"Hello {name}, you are enrolled into this {course}"
+
 if __name__ =="__main__":
     app.run(debug=True)
